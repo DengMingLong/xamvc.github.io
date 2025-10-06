@@ -1,0 +1,113 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: 200px 200px 200px 200px ;
+    grid-template-rows: 250px 250px 250px 250px ;
+    gap: 20px;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+}
+  .grid-item {
+    /* background: linear-gradient(45deg ,#218c74, #485460); */
+    background: linear-gradient(to right, #2f3640, #353b48);
+    padding: 5px;
+    font-size: 30px;
+    text-align: center;
+    border-radius: 25px;
+  }
+
+
+
+  /* Phần top */
+
+body {
+    font-family: 'Merriweather';
+    margin: 0;
+	background: linear-gradient(-45deg,#4bcffa ,#FDA7DF, #7ed6df, #e056fd);
+	background-size: 400% 400%;
+	animation: gradient 5s ease infinite;
+	height: 100vh;
+}
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+
+/* button in top */
+
+nav {
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.but1{
+    text-decoration: none;
+    color: #130f40;
+    margin-right: 23px;
+}
+.but2{
+    text-decoration: none;
+    color: #130f40;
+    margin-right: 23px;
+}
+.but3{
+    text-decoration: none;
+    color: #130f40;
+    margin-right: 23px;
+}
+.top-content{
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: row;
+    margin-bottom: 60px;
+    font-size: 22px;
+    padding: 20px;
+    padding-top: 5px;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    font-size: 22px;
+    margin-top: 10px;
+    margin-right: 10px;
+}
+.bar-content .but1:hover{
+    transform:scale(0.9, 0.9);
+    text-decoration: solid ;
+    color: red;
+}
+.bar-content .but2:hover{
+    transform:scale(0.9, 0.9);
+    text-decoration: solid ;
+    color: red;
+}
+.bar-content .but3:hover{
+    transform:scale(0.9, 0.9);
+    text-decoration: solid ;
+    color: red;
+}
+
+/* Under */
+
+.box-container{
+    padding: 0;
+    font-size: 20px;
+    color: #dff9fb;
+
+}
+
+
+.img-section {
+    margin-top: 8px;
+    width: 170px;
+    border-radius: 25px;
+}

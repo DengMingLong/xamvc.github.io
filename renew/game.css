@@ -1,0 +1,127 @@
+body {
+    font-family: 'Merriweather';
+    margin: 0;
+	background: linear-gradient(-45deg,#4bcffa ,#FDA7DF, #7ed6df, #e056fd);
+	background-size: 400% 400%;
+	animation: gradient 5s ease infinite;
+	height: 100vh;
+}
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+
+nav {
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.but1{
+    text-decoration: none;
+    color: #130f40;
+    margin-right: 23px;
+}
+.but2{
+    text-decoration: none;
+    color: #130f40;
+    margin-right: 23px;
+}
+.but3{
+    text-decoration: none;
+    color: #130f40;
+    margin-right: 23px;
+}
+.top-content{
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: row;
+    margin-bottom: 60px;
+    font-size: 22px;
+    padding: 20px;
+    padding-top: 5px;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    font-size: 22px;
+    margin-top: 10px;
+    margin-right: 10px;
+}
+.bar-content .but1:hover{
+    transform:scale(0.9, 0.9);
+    text-decoration: solid ;
+    color: red;
+}
+.bar-content .but2:hover{
+    transform:scale(0.9, 0.9);
+    text-decoration: solid ;
+    color: red;
+}
+.bar-content .but3:hover{
+    transform:scale(0.9, 0.9);
+    text-decoration: solid ;
+    color: red;
+}
+.page1{
+    margin-left: 10px;
+    border: 1px solid black;
+    width: 300px;
+    background: linear-gradient(to right, #2f3640, #353b48);
+    border-radius: 15px;
+}
+.text1{
+    color:white;
+    text-decoration: none;
+    padding: 4px;
+}
+.page1 img{
+    width: 300px;
+    border-radius: 15px;
+}
+#font1{
+    font-size: 30px;
+}
+#introduce1{
+    font-size: 18px;
+}
+.page2{
+    margin-left: 10px;
+    border: 1px solid black;
+    width: 300px;
+    background: linear-gradient(to right, #2f3640, #353b48);
+    border-radius: 15px;
+    margin-top: 10px;
+}
+.page2 img{
+    width: 300px;
+    padding: 40px 20px 20px 40px;
+    border-radius: 15px;
+}
+#font2{
+    font-size: 30px;
+}
+#introduce2{
+    font-size: 18px;
+}
+.readpage1{
+    display: flex;
+    justify-content: space-around;
+}
+.page3{
+    margin-left: 10px;
+    border: 1px solid black;
+    width: 300px;
+    height: 450px;
+    background: linear-gradient(to right, #2f3640, #353b48);
+    border-radius: 15px;
+    margin-top: 10px;
+}

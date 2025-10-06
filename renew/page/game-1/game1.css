@@ -1,0 +1,66 @@
+.cell{
+    width: 80px;
+    height: 80px;
+    border: 2px solid;
+    box-shadow: 0 0 0 2px;
+    line-height: 75px;
+    font-size: 55px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+#cellcontainer{
+    display: grid;
+    grid-template-columns: repeat(3,auto);
+    width: 225px;
+    margin: auto;
+}
+#gamecontainer{
+    font-family: "Permanent Marker", cursive;
+    text-align: center;
+}
+body {
+    /* font-family: 'Merriweather'; */
+    margin: 0;
+	background: linear-gradient(-45deg,#4bcffa ,#FDA7DF, #7ed6df, #e056fd);
+	background-size: 400% 400%;
+	animation: gradient 5s ease infinite;
+	height: 100vh;
+}
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+#restartBtn{
+    border: 1px solid #ff7675;
+    padding: 10px 20px;
+    border-radius: 35px;
+    background-color: #ff7675;
+    font-size: 26px;
+    cursor: pointer;
+    font-family: 'Merriweather';
+}
+#restartBtn:hover{
+    border: 1px solid #e17055;
+    background-color: #e17055;
+    font-weight: bold;
+}
+a{
+    text-decoration: none;
+    font-size: 28px;
+    color: #1e272e;
+}
+.clickReturn{
+    border: 1px solid linear-gradient(to right, #ffc048,#ef5777);
+    width: 260px;
+    padding: 5px;
+    background: linear-gradient(to right, #ffc048,#ef5777);
+    border-radius: 30px;
+}

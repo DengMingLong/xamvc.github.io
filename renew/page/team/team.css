@@ -1,0 +1,104 @@
+body{
+    font-family: 'Merriweather';
+    margin: 0;
+    background-image: linear-gradient(to left, #ffcccc, #7ed6df);
+}
+nav {
+    list-style: none;
+}
+ul {
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.but1{
+    text-decoration: none;
+    color: black;
+    margin-right: 23px;
+}
+.but2{
+    text-decoration: none;
+    color: black;
+    margin-right: 23px;
+}
+.but3{
+    text-decoration: none;
+    color: black;
+    margin-right: 23px;
+}
+.top-content{
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: row;
+    margin-bottom: 60px;
+    font-size: 22px;
+    padding: 20px;
+    padding-top: 5px;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    font-size: 22px;
+    margin-top: 10px;
+    margin-right: 10px;
+}
+.bar-content .but1:hover{
+    transform:scale(0.9, 0.9);
+    text-decoration: solid ;
+    color: #4834d4;
+}
+.bar-content .but2:hover{
+    transform:scale(0.9, 0.9);
+    text-decoration: solid ;
+    color: #4834d4;
+}
+.bar-content .but3:hover{
+    transform:scale(0.9, 0.9);
+    text-decoration: solid ;
+    color: #4834d4;
+}
+.bigtext{
+    text-align: center;
+    font-size: 35px;
+}
+.text-form{
+    margin-left:20px;
+    position: relative;
+    color: black;
+}
+.contact{
+    width: 600px;
+    height: 600px;
+}
+
+/* .smalltext{
+
+} */
+.introduce-admin{
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 320px;
+    height: 320px;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 20px;
+    border: 3px dashed ;
+    padding: 20px;
+}
+
+#text-first{
+    text-transform: none;
+    margin-left: 10px;
+
+}
+.smalltext{
+    font-size: 18px;
+}
+.text-admin{
+    margin-left: 10px;
+}
+.super{
+    font-size: 18px;
+}
