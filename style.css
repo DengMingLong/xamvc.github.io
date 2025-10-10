@@ -1,11 +1,30 @@
-html {
+/* Essential Part */
+html, body {
     font-family: 'Merriweather';
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+h1, h2, h3, h4, h5, p {
+    margin: 0;
+    padding: 0;
+    color: white;
 }
 
 /* Main Pages */
 #Main_Pages {
     padding: 0 0 0 0;
     margin: 0 0 0 0;
+    min-height: 100%;
+    background-color: #e3818f;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.Blog_Text {
+    text-indent: 2rem;
 }
 
 /* Top Pages */
@@ -13,10 +32,8 @@ html {
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-top: 10px;
-    margin-bottom: 10px;
-    
-    
+    margin: 0;
+    padding: 20px 0;    
 }
 
 #Pic {
@@ -37,10 +54,23 @@ html {
 
 /* Middle Pages */
 #Middle_Pages {
-    
+    /* padding: 0 0 0 2%; */
+    margin-top: 4%;
+    /* text-align: center; */
+}
+
+.Button_Project {
+    text-decoration: dashed;
+}
+
+#Introduce_myself {
+    /* margin-right: 50%; */
+    /* margin-left: 50%; */
 }
 
 /* Bottom Pages */
 #Bottom_Pages {
-
+    margin-top: auto;
+    text-align: center;
+    padding-bottom: 20px;
 }
