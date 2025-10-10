@@ -1,3 +1,7 @@
+html {
+    font-family: 'Merriweather';
+}
+
 /* Main Pages */
 #Main_Pages {
     padding: 0 0 0 0;
@@ -33,7 +37,7 @@
 
 /* Middle Pages */
 #Middle_Pages {
-
+    
 }
 
 /* Bottom Pages */
