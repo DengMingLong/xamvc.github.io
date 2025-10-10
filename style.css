@@ -4,6 +4,7 @@ html, body {
     margin: 0;
     padding: 0;
     height: 100%;
+    overflow: auto;
 }
 
 h1, h2, h3, h4, h5, p {
@@ -12,12 +13,23 @@ h1, h2, h3, h4, h5, p {
     color: black;
 }
 
+body {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE, Edge cũ */
+}
+  
+body::-webkit-scrollbar { /* Chrome, Safari, Edge mới */
+    display: none;
+}
+
 /* Main Pages */
 #Main_Pages {
     padding: 0 0 0 0;
     margin: 0 0 0 0;
-    min-height: 100%;
-    background-color: #e3818f;
+    min-height: 100vh;
+    background-color: #00809D;
+    padding: 20px;
+    height: 100vh;
 
     display: flex;
     flex-direction: column;
@@ -25,6 +37,7 @@ h1, h2, h3, h4, h5, p {
 
 .Blog_Text {
     text-indent: 2rem;
+    margin-top: px;
 }
 
 /* Top Pages */
