@@ -1,5 +1,42 @@
+/* Main Pages */
+#Main_Pages {
+    padding: 0 0 0 0;
+    margin: 0 0 0 0;
+}
+
 /* Top Pages */
 #Top_Pages {
     display: flex;
     justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    
+    
+}
+
+#Pic {
+    margin-right: 20px;
+    border-radius: 8px;
+}
+
+#Bottom_Image {
+
+}
+
+#Introduce {
+    margin: 0 0 0 0;
+    border: 0 0 0 0;
+    margin-top: 15%;
+    margin-bottom: 15%;
+}
+
+/* Middle Pages */
+#Middle_Pages {
+
+}
+
+/* Bottom Pages */
+#Bottom_Pages {
+
 }
